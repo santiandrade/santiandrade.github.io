@@ -189,8 +189,11 @@
   .sheet{height:297mm;min-height:297mm;flex-shrink:0;overflow:visible;}
   .main{padding:13mm 10mm 13mm;}
   .side{padding:11mm 8mm 9mm;}
-  .side section{margin-bottom:5px;}
+  .side section{margin-bottom:11.5px;}
   .side section:last-child{margin-bottom:0;}
+  .photo{width:27mm;margin-bottom:12px;}
+  .side .dchips{gap:3px;}
+  .side .dchip{padding:1.5px 6px;}
   .name{font-size:29px;}
   .role{font-size:12px;}
   .profile{font-size:10.2px;line-height:1.47;margin-bottom:8px;}
@@ -208,7 +211,7 @@
   .eyebrow{font-size:9px;font-weight:600;letter-spacing:1px;color:#697386;}
   .projects-header h1{font-size:30px;line-height:1.2;color:var(--ink);margin-top:4px;}
   .portfolio-note{font-size:10px;color:#697386;text-align:right;line-height:1.6;}
-  .project{display:flex;gap:12px;padding:7px 0;border-bottom:1px solid var(--line);break-inside:avoid;}
+  .project{display:flex;gap:12px;padding:5.5px 0;border-bottom:1px solid var(--line);break-inside:avoid;}
   .project:last-child{border-bottom:0;}
   .project-number{flex:0 0 23px;font-size:16px;line-height:1.3;font-weight:700;color:var(--accent);}
   .project-body{flex:1;min-width:0;}
@@ -263,18 +266,17 @@
     <section>
       <div class="ai">
         <div class="h"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M18 6l-2 2M8 16l-2 2"/><circle cx="12" cy="12" r="3.5"/></svg>AI-Assisted Dev</div>
-        <p>AI coding agents as everyday tools for software design and code implementation — faster prototyping, refactoring and reviews.</p>
+        <p>Daily use of AI coding agents for design, code and reviews, guided by written specs, custom skills and automated tests.</p>
         <div class="dchips">
           <span class="dchip">Claude Code</span>
           <span class="dchip">Codex</span>
-          <span class="dchip">Hermes</span>
         </div>
       </div>
     </section>
 
     <section>
       <h3>Tech &amp; Tools</h3>
-      <div class="dchips"><span class="dchip">Unity</span><span class="dchip">C#</span><span class="dchip">Android / iOS</span><span class="dchip">UI Toolkit</span><span class="dchip">uGUI</span><span class="dchip">Input System</span><span class="dchip">Unity IAP / Ads</span><span class="dchip">PlayFab</span><span class="dchip">UGS</span><span class="dchip">Firebase</span><span class="dchip">REST APIs</span><span class="dchip">WebSockets</span><span class="dchip">Git / GitHub / Perforce / TFS</span><span class="dchip">Google Cloud</span><span class="dchip">Rider</span><span class="dchip">Figma</span><span class="dchip">TypeScript</span><span class="dchip">SQL Server</span><span class="dchip">SOLID</span><span class="dchip">Blockchain</span><span class="dchip">Notion</span><span class="dchip">Slack</span></div>
+      <div class="dchips"><span class="dchip">Unity</span><span class="dchip">C#</span><span class="dchip">Android / iOS</span><span class="dchip">Rider</span><span class="dchip">UI Toolkit / uGUI</span><span class="dchip">Addressables</span><span class="dchip">Input System</span><span class="dchip">Unity IAP / Ads</span><span class="dchip">UGS</span><span class="dchip">Steamworks</span><span class="dchip">REST APIs</span><span class="dchip">WebSockets</span><span class="dchip">SOLID</span><span class="dchip">Git / GitHub / Perforce / TFS</span><span class="dchip">Figma</span><span class="dchip">TypeScript</span><span class="dchip">SQL Server</span><span class="dchip">Blockchain</span><span class="dchip">Notion</span><span class="dchip">Slack</span></div>
     </section>
 
     <section>
@@ -323,7 +325,7 @@
     </div>
     <section>
       <h2>Profile</h2>
-      <p class="profile">Game developer and software engineer with <b>10+ years in Unity and C#</b>, building games across <b>mobile and PC</b>, with a background in web development. Specialized in <b>gameplay, UI/UX and polish</b>, with experience in progression, online services and performance optimization. Curious, creative and communicative; a fast learner of new technologies.</p>
+      <p class="profile">Game developer and software engineer with <b>10+ years in Unity and C#</b>, building games across <b>mobile and PC</b>, with a background in web development. Specialized in <b>gameplay, UI/UX and polish</b>, with experience in <b>progression, online services and performance optimization</b>. Curious, creative and communicative; a fast learner of new technologies.</p>
       <p class="profile">Hands-on across the <b>full mobile game lifecycle</b>: design and prototyping, gameplay and touch interfaces, animation and audio integration, monetization, testing, optimization, Android/iOS builds, store releases and ongoing updates. Experienced in leading teams, collaborating across disciplines and working with <b>agile methodologies</b>; I use <b>Claude Code and Codex daily</b> for implementation, refactoring and reviews.</p>
     </section>
     <section class="experience">
@@ -333,8 +335,8 @@
           <div class="job-head"><div class="r">Full Stack Game Developer · <span class="c">Histeria Gamedev</span></div><div class="p">2026 — Present</div></div>
           <div class="loc">Independent development · Málaga, Spain</div>
           <ul class="pts">
-            <li><b>City Races:</b> Developing a collection of minigames set in procedurally generated cities, with releases planned for mobile and Steam. Responsible for gameplay, UI, progression and online services.</li>
-            <li><b>City Generator:</b> Created an open-source Unity editor tool for generating configurable cities with roads, traffic and pedestrians.</li>
+            <li><b>City Races:</b> Developing a collection of driving minigames set in procedurally generated cities, with releases planned for mobile and Steam. Responsible for gameplay, UI, C# backend, monetization and mobile optimization.</li>
+            <li><b>City Generator:</b> Created and maintain an open-source Unity editor tool for generating configurable cities with roads, traffic and pedestrians.</li>
           </ul>
         </div>
         <div class="job">
@@ -390,23 +392,23 @@
     <header class="projects-header"><div><div class="eyebrow">Santiago Andrade Lara · Senior Game Developer · Software Engineer</div><h1>Projects</h1></div><div class="portfolio-note">Gameplay · UI/UX · Tools<br>Mobile · PC · Web</div></header>
     <div class="project-list">
     <article class="project"><div class="project-number">01</div><div class="project-body">
-      <div class="project-heading"><h2>City Races</h2><a class="project-url" href="https://santihisteria.itch.io/taxi" target="_blank" rel="noopener noreferrer">https://santihisteria.itch.io/taxi</a></div><div class="project-meta">Independent project · In development for mobile and Steam</div>
-      <ul class="pts"><li>Building a series of minigames set in cities built with my City Generator tool. The first, TAXI!, combines arcade driving, passenger pickups and drop-offs, reputation and progression.</li><li>Integrated Unity Gaming Services (UGS) for accounts and leaderboards, with Cloud Code score validation and offline retries. Built UI Toolkit menus and HUDs with remappable controls.</li><li>Kept streets busy by focusing the simulation around the player. At a density equivalent to 1,000 cars and 1,000 pedestrians citywide, in all 36 PC tests, at least 95% of frames stayed within the time budget for 60 FPS.</li></ul>
-      <div class="project-tech">Unity · C# · UI Toolkit</div>
+      <div class="project-heading"><h2>City Races</h2><a class="project-url" href="https://santihisteria.itch.io/taxi" target="_blank" rel="noopener noreferrer">https://santihisteria.itch.io/taxi</a></div><div class="project-meta">Independent project · In development for mobile and Steam · Windows demo on itch.io</div>
+      <ul class="pts"><li>Building a collection of driving minigames: TAXI!, an arcade game with levels, reputation and changing weather, and City Cruise, a free drive with landmark visits. Features themed cities, unlockable vehicles and localization into several languages.</li><li>Brought the PC game to Android within the same project: touch controls and UI, Google Play Games sign-in and quality levels chosen per device. Profiled and optimized performance on a physical low-end phone.</li><li>Wrote the C# backend on Unity Gaming Services (Cloud Code): score validation, leaderboards, virtual currency, shop, achievements and Google Play purchase validation. Integrated interstitial and rewarded ads with Unity LevelPlay.</li><li>Set up remote content with Addressables and Cloud Content Delivery, so new cities and vehicles can be added without a new build.</li><li>Optimized the game to keep streets full of cars and pedestrians while running smoothly, by focusing the simulation around the player and measuring performance with automated benchmarks.</li></ul>
+      <div class="project-tech">Unity 6 · C# · UI Toolkit · Addressables · UGS · Unity IAP · LevelPlay · Steamworks</div>
     </div></article>
     <article class="project"><div class="project-number">02</div><div class="project-body">
       <div class="project-heading"><h2>City Generator</h2><a class="project-url" href="https://github.com/santiandrade/Unity-CityGenerator" target="_blank" rel="noopener noreferrer">https://github.com/santiandrade/Unity-CityGenerator</a></div><div class="project-meta">Independent project · Open-source Unity editor tool</div>
-      <ul class="pts"><li>Created a procedural city generator with configurable layouts, buildings, roads, traffic, pedestrians, minimaps and day/night cycles; distributed as a versioned UPM package with a documented per-city runtime API.</li><li>Built traffic and pedestrian graphs, allocation-free BFS pathfinding and spatial indices; optimized agent updates and physics, with EditMode, PlayMode and performance tests. Integrated the package into City Races.</li></ul>
+      <ul class="pts"><li>Created a procedural city generator with custom city outlines, themed districts, traffic with optional vehicle physics, pedestrians, minimaps and day/night cycles; distributed as a versioned UPM package with a documented runtime API.</li><li>Built traffic and pedestrian graphs, allocation-free BFS pathfinding and spatial indices, with EditMode, PlayMode and performance tests. Optimized the simulation to handle large numbers of cars and pedestrians. Powers City Races.</li></ul>
       <div class="project-tech">Unity Editor · UI Toolkit · UPM · Graph-based navigation</div>
     </div></article>
     <article class="project"><div class="project-number">03</div><div class="project-body">
       <div class="project-heading"><h2>Decentraland</h2><a class="project-url" href="http://decentraland.org" target="_blank" rel="noopener noreferrer">http://decentraland.org</a></div><div class="project-meta">Senior Software Engineer · Decentralized Web3 metaverse</div>
-      <ul class="pts"><li>Shipped chat and friends, avatar customization, Profile HUD, events and places menus, world map, settings and onboarding in the Unity client.</li><li>Integrated back-end services, content and user moderation, gamification/monetization and SDK components; improved performance and automated test coverage within a live production product.</li><li>See the open-source code I worked on: <a href="https://github.com/decentraland/unity-explorer" target="_blank" rel="noopener noreferrer">github.com/decentraland/unity-explorer</a></li></ul>
+      <ul class="pts"><li>Shipped chat and friends, avatar customization, Profile HUD, events and places menus, world map, settings and onboarding.</li><li>Integrated back-end services, content and user moderation, gamification/monetization and SDK components; improved performance and automated test coverage within a live production product.</li><li>See the open-source code I worked on: <a href="https://github.com/decentraland/unity-explorer" target="_blank" rel="noopener noreferrer">github.com/decentraland/unity-explorer</a></li></ul>
       <div class="project-tech">Unity · C# · REST / HTTP · WebSockets · Web3</div>
     </div></article>
     <article class="project"><div class="project-number">04</div><div class="project-body">
       <div class="project-heading"><h2>Ghost Racing: Formula E</h2><a class="project-url" href="https://www.youtube.com/watch?v=ZhsEcBofBSo" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=ZhsEcBofBSo</a></div><div class="project-meta">Lead / Senior Game Programmer · Virtually Live · iOS &amp; Android</div>
-      <ul class="pts"><li>Developed gameplay mechanics and game modes for a mobile racing game that lets players compete against real Formula E drivers using live race data; implemented real-time client/server communication with WebSockets and Firebase.</li><li>Led a seven-programmer team and coordinated the mobile delivery pipeline across disciplines, including testing, production builds, store releases and DLC content updates. Published on the Apple App Store and Google Play. The game is no longer listed after Virtually Live ended support.</li></ul>
+      <ul class="pts"><li>Developed gameplay mechanics and game modes for a mobile racing game that lets players compete against real Formula E drivers using live race data; implemented real-time client/server communication with WebSockets and Firebase.</li><li>Led a seven-programmer team and coordinated the mobile delivery pipeline across disciplines, including testing, production builds, store releases and DLC content updates. Published on the Apple App Store and Google Play. No longer listed since support ended.</li></ul>
       <div class="project-tech">Unity · C# · WebSockets · Firebase · Git / Perforce</div>
     </div></article>
     <article class="project"><div class="project-number">05</div><div class="project-body">
